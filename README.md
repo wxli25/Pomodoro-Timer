@@ -2,10 +2,6 @@
 
 A clean, minimal Pomodoro timer app for Android built with Jetpack Compose. Track your focus sessions by activity, visualize your productivity trends, and stay motivated with a warm, distraction-free UI.
 
-## Screenshots
-
-> *(Add screenshots here)*
-
 ## Features
 
 ### Timer
@@ -31,38 +27,6 @@ A clean, minimal Pomodoro timer app for Android built with Jetpack Compose. Trac
   - **Week** — bar chart and totals for any past week
   - **Month** — week-by-week bars and totals for any past month
 
-## Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Language | Kotlin |
-| UI | Jetpack Compose + Material 3 |
-| Architecture | MVVM (ViewModel + StateFlow) |
-| Database | Room (SQLite) |
-| Preferences | DataStore |
-| Navigation | Navigation Compose |
-| Background | Foreground Service |
-
-## Project Structure
-
-```
-app/src/main/java/com/pomodoro/timer/
-├── data/
-│   ├── local/          # Room database, DAOs, entities
-│   ├── model/          # Domain models (Tag)
-│   ├── preferences/    # DataStore user preferences
-│   └── repository/     # SessionRepository, TagRepository
-├── service/            # TimerForegroundService
-└── ui/
-    ├── components/     # CircularTimer, TomatoMascot, TagCard, PomoIcon
-    ├── navigation/     # AppNavigation
-    ├── screens/
-    │   ├── focus/      # FocusScreen + FocusViewModel
-    │   ├── main/       # MainScreen (3-page pager)
-    │   ├── stats/      # DailyStatsScreen, SummaryScreen, StatsViewModel
-    │   └── tags/       # TagsScreen + TagsViewModel
-    └── theme/          # Colors, typography, theme
-```
 
 ## Requirements
 
@@ -82,12 +46,6 @@ Clone the repo and open in Android Studio, or build from the command line:
 ```
 
 The output APK will be at `app/build/outputs/apk/debug/app-debug.apk`.
-
-## Data Model
-
-**Tag** — a named focus activity with a color and default duration.
-
-**Session** — a single Pomodoro run, storing start/end time, duration in seconds, the associated tag, and whether it was completed or abandoned. Sessions from deleted tags are retained (tag reference set to null).
 
 ## License
 
